@@ -49,19 +49,6 @@ Quick option:
 - Tutorial publish date: January 19, 2024.
 - This repository is a tutorial-based implementation.
 
-## Push To GitHub
-
-Run in the project folder:
-
-git init
-git add .
-git commit -m "Add VR Solar System project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-git push -u origin main
-
-If Git is already initialized, skip git init.
-
 ## Credits
 
 - Framework: A-Frame
